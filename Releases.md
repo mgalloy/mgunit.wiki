@@ -1,3 +1,19 @@
+### mgunit 1.3.0
+
+* [mgunit 1.2.0][1.3.0]
+
+*Released 12 February 2013*
+
+* Added optional `OUTPUT` keyword to tests which, if present and set during the
+  the test, is echoed to the output.
+* Added utilities to help test GUI applications.
+* Updated "Using mgunit" documentation.
+* Adding `error_is_skip.pro` batch file with optional variable `MGUNIT_SKIP_MSG`
+  which can be set prior to including error_is_skip.pro to a message that will
+  be used if an error causes the skip.
+* Updated look for HTML output.
+
+
 ### mgunit 1.2.0
 
 * [mgunit 1.2.0][1.2.0]
@@ -47,3 +63,5 @@
 
 [1.2.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.2-r119.zip
 [1.2.0-src]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-src-1.2-r119.zip
+
+[1.3.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.3.0.zip
