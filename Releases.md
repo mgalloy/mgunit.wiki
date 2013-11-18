@@ -1,4 +1,4 @@
-### mgunit 1.3.0
+### mgunit 1.4.0
 
 * [mgunit 1.4.0][1.4.0]
 
@@ -11,6 +11,7 @@
 * Added RUNNERS keyword and allowed FILENAMES to accept a string array so that
   output can be send to multiple outputs
 
+### mgunit 1.3.0
 
 * [mgunit 1.3.0][1.3.0]
 
