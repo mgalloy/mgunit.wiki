@@ -1,5 +1,17 @@
 ### mgunit 1.3.0
 
+* [mgunit 1.4.0][1.4.0]
+
+*Released 18 November 2013*
+
+* Checks for updates when using the VERSION keyword.
+
+* Fix for test cases with no valid tests.
+
+* Added RUNNERS keyword and allowed FILENAMES to accept a string array so that
+  output can be send to multiple outputs
+
+
 * [mgunit 1.3.0][1.3.0]
 
 *Released 12 February 2013*
@@ -65,3 +77,5 @@
 [1.2.0-src]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-src-1.2-r119.zip
 
 [1.3.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.3.0.zip
+
+[1.4.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.4.0.tar.gz
