@@ -17,7 +17,7 @@
 
 * [mgunit 1.4.0][1.4.0]
 
-*Released 18 November 2013*
+*Released 18 May 2015*
 
 * Checks for updates when using the VERSION keyword.
 
