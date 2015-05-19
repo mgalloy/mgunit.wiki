@@ -1,3 +1,18 @@
+### mgunit 1.5.0
+
+* [mgunit 1.5.0][1.5.0]
+
+*Released 18 November 2013*
+
+* Passing keywords to MGUNIT down to MGutTestCase subclasses.
+
+* Reporting coverage of tested routines.
+
+* Adding Cobertura output option.
+
+* Allowing up to 8 arguments for substituting into ASSERT error message.
+
+
 ### mgunit 1.4.0
 
 * [mgunit 1.4.0][1.4.0]
@@ -80,3 +95,5 @@
 [1.3.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.3.0.zip
 
 [1.4.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.4.0.tar.gz
+
+[1.5.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.5.0.tar.gz
