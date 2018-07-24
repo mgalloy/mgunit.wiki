@@ -1,6 +1,6 @@
 ### mgunit 1.6
 
-* [mgunit 1.5.0][1.5.0]
+* [mgunit 1.6.0][1.6.0]
 
 *Released 24 July 2018*
 
