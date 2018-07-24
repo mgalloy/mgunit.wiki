@@ -1,3 +1,19 @@
+### mgunit 1.6
+
+* [mgunit 1.5.0][1.5.0]
+
+*Released 24 July 2018*
+
+* Fix for bug when no filename with jUnit output format
+
+* Recursively search directories below test suite home directory for *_ut. pro
+  and *_uts.pro files
+
+* Fixed for bug in mguttestsuite_define::addTestingFolder that did not add
+  absolute paths correctly
+
+* Add superclasses of test classes recursively
+
 ### mgunit 1.5.0
 
 * [mgunit 1.5.0][1.5.0]
@@ -97,3 +113,5 @@
 [1.4.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.4.0.tar.gz
 
 [1.5.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.5.0.tar.gz
+
+[1.6.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.6.0.tar.gz
