@@ -123,3 +123,4 @@
 [1.5.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.5.0.tar.gz
 
 [1.6.0]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.6.0.tar.gz
+[1.6.1]: https://github.com/mgalloy/mgunit/wiki/releases/mgunit-1.6.1.tar.gz
