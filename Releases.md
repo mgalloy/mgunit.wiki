@@ -1,4 +1,12 @@
-### mgunit 1.6
+### mgunit 1.6.1
+
+* [mgunit 1.6.1][1.6.1]
+
+*Released 17 April 2026*
+
+* Fix for reporting skipped tests with jUnit output format
+
+### mgunit 1.6.0
 
 * [mgunit 1.6.0][1.6.0]
 
